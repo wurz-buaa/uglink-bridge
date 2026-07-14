@@ -3,7 +3,7 @@ main = "dist/index.js"
 compatibility_date = "2025-04-09"
 compatibility_flags = ["nodejs_compat"]
 [vars]
-BASE_URL = "https://ug.link/DXP4800PLUS-50C3"
+BASE_URL = "https://dxp4800plus-50c3.cn3.ug.link"
 PORT = "8080"
 USERNAME = "wurz"
 
